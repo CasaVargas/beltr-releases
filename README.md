@@ -214,6 +214,8 @@ phone browsers only turn on the microphone over HTTPS. The container serves its 
 
 This repository holds the **release artifacts and auto-update feed** for the desktop app, plus the public issue tracker and discussions. The source code is private.
 
+Beltr is made by [Casa Vargas](https://casavargas.app), which also makes three free, open source apps: [Nimbus](https://github.com/CasaVargas/Nimbus) (every cloud you use in one Mac window, built on rclone), [Deckle](https://github.com/CasaVargas/deckle) (a morning newspaper for your Kindle, Kobo or reMarkable) and [DebridDownloader](https://github.com/CasaVargas/DebridDownloader) (a desktop client for Real-Debrid, TorBox, Premiumize and AllDebrid).
+
 ## License
 
 Beltr is proprietary software from Casa Vargas LLC. Third-party components and their licenses are listed at [beltr.app/acknowledgments](https://beltr.app/acknowledgments) and under Settings → About → Acknowledgments in the app. Beltr was developed with the assistance of AI coding tools. All product decisions, testing, and final code are reviewed and directed by its developer.
