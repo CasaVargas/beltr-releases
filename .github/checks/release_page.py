@@ -114,7 +114,12 @@ def check():
             response.raise_for_status()
             return response
 
-        release = get(API).json()
+        # Shared runner IPs can exhaust the anonymous GitHub API quota.
+        token = os.getenv("GITHUB_TOKEN")
+        headers = {"Authorization": f"Bearer {token}"} if token else {}
+        latest = session.get(API, headers=headers, timeout=20)
+        latest.raise_for_status()
+        release = latest.json()
         tag = stable(release, os.getenv("RELEASE_TAG"))
         print(f"Checking stable release {tag}")
         require(f"<title>stable: {tag}</title>" in get(BADGE).text,
