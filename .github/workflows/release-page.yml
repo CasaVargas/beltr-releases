@@ -1,0 +1,49 @@
+name: Release page
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  release:
+    types: [published, released, edited]
+  schedule:
+    - cron: '37 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    name: README, screenshots and stable installers
+    if: >-
+      github.event_name != 'release' ||
+      (!github.event.release.draft && !github.event.release.prerelease &&
+       startsWith(github.event.release.tag_name, 'v'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # A promoted tag can point at an older README.
+          ref: ${{ github.event_name == 'release' && 'main' || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=":all:" -r .github/checks/requirements.txt
+      - run: python -m unittest discover -s .github/checks
+      - name: Check the public release page
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          # Allow the badge, website and download redirects to catch up after promotion.
+          delays=(0 15 45)
+          if [[ "$GITHUB_EVENT_NAME" == release ]]; then delays=(0 30 90 180 360); fi
+          for delay in "${delays[@]}"; do
+            sleep "$delay"
+            if python .github/checks/release_page.py; then exit 0; fi
+          done
+          echo "::error::Release page validation failed. See the failed URLs or checks above."
+          exit 1
