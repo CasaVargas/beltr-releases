@@ -38,8 +38,8 @@ jobs:
           RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           # Allow the badge, website and download redirects to catch up after promotion.
-          delays=(0 15)
-          if [[ "$GITHUB_EVENT_NAME" == release ]]; then delays=(0 30 90 180 300); fi
+          delays=(0 15 45)
+          if [[ "$GITHUB_EVENT_NAME" == release ]]; then delays=(0 30 90 180 360); fi
           for delay in "${delays[@]}"; do
             sleep "$delay"
             if python .github/checks/release_page.py; then exit 0; fi

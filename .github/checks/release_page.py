@@ -88,7 +88,8 @@ def installer(release, key, redirect):
     asset = next((a for a in release["assets"] if a["name"] == name), None)
     require(asset and asset["state"] == "uploaded" and asset["size"] > 0 and
             asset["browser_download_url"] == url, f"Missing or incomplete stable asset {name}")
-    require(redirect == url, f"{DL + key} should redirect to {url}")
+    actual = (redirect or "no location").split("?")[0]
+    require(redirect == url, f"{DL + key} returned {actual}, expected {url}")
     return url
 
 
@@ -140,14 +141,22 @@ def check():
             require(data == get(SITE + path + "?release=" + tag).content,
                     f"Cached image differs from the release copy of {path}")
             print("Verified", path)
+        failures = []
         for key in INSTALLERS:
-            response = session.head(DL + key, allow_redirects=False, timeout=20)
-            require(response.status_code == 302, f"{DL + key} returned {response.status_code}")
-            url = installer(release, key, response.headers.get("Location"))
-            # HEAD follows the signed GitHub URL without downloading an installer.
-            result = session.head(url, allow_redirects=True, timeout=20)
-            require(result.status_code == 200, f"{url} returned {result.status_code}")
-            print("Verified", url)
+            try:
+                response = session.head(DL + key, allow_redirects=False, timeout=20)
+                require(response.status_code == 302, f"{DL + key} returned {response.status_code}")
+                url = installer(release, key, response.headers.get("Location"))
+                # HEAD follows the signed GitHub URL without downloading an installer.
+                result = session.head(url, allow_redirects=True, timeout=20)
+                require(result.status_code == 200, f"{url} returned {result.status_code}")
+                print("Verified", url)
+            except ValueError as error:
+                failures.append(str(error))
+            except requests.RequestException as error:
+                failures.append(f"{DL + key} failed with {type(error).__name__}")
+        if failures:
+            sys.exit("\n".join(failures))
 
 
 if __name__ == "__main__":
