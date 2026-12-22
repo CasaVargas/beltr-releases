@@ -1,22 +1,11 @@
 {
-  "current": null,
-  "high": null,
+  "current": "v2.1.0",
+  "high": "v2.1.0",
   "paused": false,
-  "pending": {
-    "fingerprint": "6d3bd6ffd344c3d4ed5e2edd73a12eb9849ffe8d10d6529cdcedf8ee11a11104",
-    "previous": {
-      "beta": null,
-      "beta-cuda": null,
-      "beta-openvino": null
-    },
-    "tag": "v2.1.0",
-    "target": {
-      "cpu": "sha256:a2b6438918a49e4d18d0b4cff69533eb93c838f351512fd95a4097f4f5200f90",
-      "cuda": "sha256:c7bad02a6e129ce7c9fddee0f74a75db678657176480d53f9097b42ff3c1e9db",
-      "openvino": "sha256:0bbb79f338fb7deff59438166a886e588a0409d72548acebd932c4a342e94dcd"
-    }
+  "pending": null,
+  "published": {
+    "v2.1.0": "6d3bd6ffd344c3d4ed5e2edd73a12eb9849ffe8d10d6529cdcedf8ee11a11104"
   },
-  "published": {},
   "schema": 1,
   "withdrawn": []
 }
