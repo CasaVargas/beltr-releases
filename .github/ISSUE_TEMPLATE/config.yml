@@ -8,7 +8,7 @@ contact_links:
     about: Quick help from other hosts and the developer.
   - name: Email support
     url: mailto:support@beltr.app
-    about: Anything involving a license key, an order number or a support bundle. Please do not post those publicly.
+    about: Anything involving a license key, an order number or a diagnostics file. Please do not post those publicly.
   - name: Feature requests and questions
     url: https://github.com/CasaVargas/beltr-releases/discussions
     about: Vote on what gets built next or ask how something works.
