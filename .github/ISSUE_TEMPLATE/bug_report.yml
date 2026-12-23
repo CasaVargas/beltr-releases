@@ -5,12 +5,12 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the report. A support bundle (in the app: **Settings → About → Get Support Bundle**) is the fastest way to a fix, but it contains your logs, so email it to support@beltr.app rather than attaching it here. Never post a license key or order number in a public issue.
+        Thanks for the report. A diagnostics file (in the app: **Settings → Tools → Send me a diagnostics file**) is the fastest way to a fix, but it contains your logs, so email it to support@beltr.app rather than attaching it here. Never post a license key or order number in a public issue.
   - type: input
     id: version
     attributes:
       label: Beltr version
-      description: Settings → About shows it. Say "container" plus the image tag for a self-hosted install.
+      description: Settings → Beltr → Version shows it. Say "container" plus the image tag for a self-hosted install.
       placeholder: v1.61.0
     validations:
       required: true
