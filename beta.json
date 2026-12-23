@@ -1,7 +1,7 @@
 {
-  "publishedAt": "2026-12-23T03:15:10Z",
-  "revision": 4,
+  "publishedAt": "2026-12-23T05:21:17Z",
+  "revision": 5,
   "schema": 1,
-  "state": "active",
-  "tag": "v2.3.0-beta.1"
+  "state": "paused",
+  "tag": null
 }

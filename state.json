@@ -1,7 +1,7 @@
 {
   "current": "v2.3.0-beta.1",
   "high": "v2.3.0-beta.1",
-  "paused": false,
+  "paused": true,
   "pending": null,
   "published": {
     "v2.1.0": "6d3bd6ffd344c3d4ed5e2edd73a12eb9849ffe8d10d6529cdcedf8ee11a11104",
