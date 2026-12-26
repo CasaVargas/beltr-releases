@@ -1,21 +1,8 @@
 {
-  "current": "v2.4.0",
-  "high": "v2.4.0",
+  "current": "v2.4.1",
+  "high": "v2.4.1",
   "paused": false,
-  "pending": {
-    "fingerprint": "db3d5445597912da2fd3140efb5e29805f9bfcf31fa8f6d023a5cdfce28ad995",
-    "previous": {
-      "beta": "sha256:7338cdf9b490b79bc2a1fe2cdbf0d2634c922d9cdb8370caa0c86ba331228f7b",
-      "beta-cuda": "sha256:52c6fed87af120eeebb696141a5c9f5aab9bae3b446ae131595bfd1dd96303a7",
-      "beta-openvino": "sha256:5bc4828a6fa7d02d26c89ecef6fbce860da5bb77134f4cfd319245e4906bf37b"
-    },
-    "tag": "v2.4.1",
-    "target": {
-      "cpu": "sha256:fe655007f919932eef5e8625862e80ff1d023d3bc920fe403858174e95e3d0df",
-      "cuda": "sha256:073fe38825fc0f5ffbde61c0c2205f602b70968122f4aae7f06eb96aac430e03",
-      "openvino": "sha256:a651e8811d5f6396e2c7a2a075123a9ba4c3edb586dc4147ba3c968a8d7eb7e4"
-    }
-  },
+  "pending": null,
   "published": {
     "v2.1.0": "6d3bd6ffd344c3d4ed5e2edd73a12eb9849ffe8d10d6529cdcedf8ee11a11104",
     "v2.2.0": "725272d0724a18c1709ff8e6c64bb1046712ef67cfe01c537080f1ba8fd8846e",
@@ -23,7 +10,8 @@
     "v2.3.0-beta.1": "4f202c4490c1385236beb787a855d51a126bdfab5e5e2b3a33b5e5b109ce711f",
     "v2.3.0-beta.2": "6487dbb002e029a98af06223bcbbed0b685f021ce195bfacf145a8f2f19e3427",
     "v2.3.0-beta.3": "e562c95e83e2348fa2eb15071bc9af9286e79f7d13db3abac3b689eb5f8e7268",
-    "v2.4.0": "df5a9fbbaab805465be775f7325822d854b639b6da2cd1689e58cf3f5f98250c"
+    "v2.4.0": "df5a9fbbaab805465be775f7325822d854b639b6da2cd1689e58cf3f5f98250c",
+    "v2.4.1": "db3d5445597912da2fd3140efb5e29805f9bfcf31fa8f6d023a5cdfce28ad995"
   },
   "schema": 1,
   "withdrawn": []
