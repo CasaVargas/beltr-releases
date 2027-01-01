@@ -1,21 +1,13 @@
 {
-  "current": "v2.5.0-beta.2",
-  "high": "v2.5.0-beta.2",
-  "paused": false,
-  "pending": {
-    "fingerprint": "eef21a1db417ab24bcef43db281afe3d2de2403ac1955d94fae79f4af9d0328f",
-    "previous": {
-      "beta": "sha256:b8d37bb2a67101594eb214bb479411405f2cf9556a534989fb4c21a0e808c99e",
-      "beta-cuda": "sha256:3ef16cbbe1c75ce24bce63b38c77f2baedfe74fc622390a298cd92906d7627d5",
-      "beta-openvino": "sha256:6e7a030be0933e55f036552e98959fac96ae7d13fd4704f2bf26005943e039be"
-    },
-    "tag": "v2.5.0-beta.3",
-    "target": {
-      "cpu": "sha256:b1bba2c09eb04e54384783bb792542fb04f59ab910f2347a89c6fa7ad20e7f02",
-      "cuda": "sha256:daba346b008d4da59f3a98958518ef4a33c9bbcba6a70753aef05e3e60230d09",
-      "openvino": "sha256:59f51256ca2150ed1d1708abd494638fbc672aeb337560c12bb58437dd99a40e"
-    }
+  "current": "v2.5.0-beta.3",
+  "discord_pending": "v2.5.0-beta.3",
+  "high": "v2.5.0-beta.3",
+  "native_pending": {
+    "sha": "a2ba77158a0cd26fa677af26e94c69befc75efb3",
+    "tag": "v2.5.0-beta.3"
   },
+  "paused": false,
+  "pending": null,
   "published": {
     "v2.1.0": "6d3bd6ffd344c3d4ed5e2edd73a12eb9849ffe8d10d6529cdcedf8ee11a11104",
     "v2.2.0": "725272d0724a18c1709ff8e6c64bb1046712ef67cfe01c537080f1ba8fd8846e",
@@ -26,7 +18,8 @@
     "v2.4.0": "df5a9fbbaab805465be775f7325822d854b639b6da2cd1689e58cf3f5f98250c",
     "v2.4.1": "db3d5445597912da2fd3140efb5e29805f9bfcf31fa8f6d023a5cdfce28ad995",
     "v2.5.0-beta.1": "2126cb21a20d3c00780e038c48c36b92632203cc63e22002f272929e632e64d7",
-    "v2.5.0-beta.2": "512f68fb380f44983f885f5f07bf0816b45aaacaef4851f26279739bb0626132"
+    "v2.5.0-beta.2": "512f68fb380f44983f885f5f07bf0816b45aaacaef4851f26279739bb0626132",
+    "v2.5.0-beta.3": "eef21a1db417ab24bcef43db281afe3d2de2403ac1955d94fae79f4af9d0328f"
   },
   "schema": 1,
   "withdrawn": []
