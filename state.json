@@ -2,10 +2,6 @@
   "current": "v2.5.0-beta.3",
   "discord_pending": "v2.5.0-beta.3",
   "high": "v2.5.0-beta.3",
-  "native_pending": {
-    "sha": "a2ba77158a0cd26fa677af26e94c69befc75efb3",
-    "tag": "v2.5.0-beta.3"
-  },
   "paused": false,
   "pending": null,
   "published": {
